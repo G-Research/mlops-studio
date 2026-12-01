@@ -10,7 +10,7 @@ project:
   administrators:
     - name: Alexander Scammon
       affiliation: G-Research
-      email: alex.scammon@gresearch.com
+      email: alex@gr-oss.io
       social: https://github.com/stackedsax
       primary: true
   repositories:
@@ -32,7 +32,7 @@ repository:
   core-team:
     - name: Alexander Scammon
       affiliation: G-Research
-      email: alex.scammon@gresearch.com
+      email: alex@gr-oss.io
       social: https://github.com/stackedsax
       primary: true
   license:

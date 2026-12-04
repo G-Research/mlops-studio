@@ -1,0 +1,45 @@
+header:
+  schema-version: 2.2.0
+  last-updated: '2026-12-03'
+  last-reviewed: '2026-12-03'
+  url: https://github.com/G-Research/mlops-studio/tree/main/.github/security-insights.yml
+
+project:
+  name: MLOps Studio
+  homepage: https://github.com/G-Research/mlops-studio
+  administrators:
+    - name: Alexander Scammon
+      affiliation: G-Research
+      email: alex@gr-oss.io
+      social: https://github.com/stackedsax
+      primary: true
+  repositories:
+    - name: MLOps Studio
+      url: https://github.com/G-Research/mlops-studio
+      comment: |
+        MLOps Studio is the core repo for the MLOps Studio project.
+  vulnerability-reporting:
+    reports-accepted: true
+    bug-bounty-available: false
+    policy: https://github.com/G-Research/mlops-studio/blob/main/SECURITY.md
+
+repository:
+  url: https://github.com/G-Research/mlops-studio
+  status: active
+  bug-fixes-only: false
+  accepts-change-request: true
+  accepts-automated-change-request: false
+  core-team:
+    - name: Alexander Scammon
+      affiliation: G-Research
+      email: alex@gr-oss.io
+      social: https://github.com/stackedsax
+      primary: true
+  license:
+    url: https://github.com/G-Research/mlops-studio/blob/main/LICENSE
+    expression: Apache-2.0
+  security:
+    assessments:
+      self:
+        comment: |
+          Self assessment has not yet been completed.
